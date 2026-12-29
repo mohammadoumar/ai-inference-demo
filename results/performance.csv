@@ -1,0 +1,2 @@
+timestamp,model,device,model_load_time,input_tokens,output_tokens,latency,tokens_per_second,gpu_memory_before_mb,gpu_memory_after_mb,peak_gpu_memory_mb
+2026-12-29T16:57:16.618149,Qwen/Qwen2.5-1.5B-Instruct,cuda,7.566,41,128,5.853,21.87,2945.28,2953.4,2960.62
